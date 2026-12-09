@@ -1,20 +1,20 @@
 {
-  "name": "odxtools",
-  "package": "odxtools",
-  "version": "1.0.0",
-  "title": "مكتبة odxtools — مكتبة odxtools للغة APL للغة APL",
-  "description": "مكتبة odxtools للغة APL. كلمات عربية للغة APL تلف حزمة odxtools.",
-  "entry": "odxtools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "odxtools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "odxtools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-odxtools"
+ "name": "odxtools",
+ "package": "odxtools",
+ "version": "1.0.0",
+ "title": "مكتبة odxtools للغة APL",
+ "description": "مكتبة odxtools للغة APL. كلمات عربية للغة APL تلف حزمة odxtools.",
+ "entry": "odxtools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "odxtools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "odxtools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-odxtools"
 }
