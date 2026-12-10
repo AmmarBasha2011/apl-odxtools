@@ -3,7 +3,7 @@
  "package": "odxtools",
  "version": "1.0.0",
  "title": "مكتبة odxtools للغة APL",
- "description": "مكتبة odxtools للغة APL. كلمات عربية للغة APL تلف حزمة odxtools.",
+ "description": "معالجة ملفات تشخيص السيارات بصيغة ODX بأسماء عربية: البيانات الوصفية والخدمات.",
  "entry": "odxtools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
